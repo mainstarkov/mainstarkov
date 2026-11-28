@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hedgehog-big-basket.png">
-  <img src="assets/hedgehog-big-basket.gif" alt="Пиксельный ёжик гуляет по ночному лесу и складывает грибы в корзинку" width="960" height="300">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hedgehog-forest-cycle.png">
+  <img src="assets/hedgehog-forest-cycle.gif" alt="Пиксельный ёжик гуляет по лесу утром и ночью и складывает грибы в корзинку" width="960" height="300">
 </picture>
 
 # mainstarkov
